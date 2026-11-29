@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Astro Master - Profil et Générateur</title>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<title>Astro Master - Profil</title>
 <style>
   * {
     margin: 0;
@@ -245,6 +244,12 @@
     transition: all 0.2s;
     border-radius: 2px;
   }
+  .audience { margin-left: auto; font-size: 10px; letter-spacing: 1px; padding: 3px 8px; border: 1px solid; border-radius: 2px; white-space: nowrap; }
+  .audience.tous { color: #4da3ff; border-color: #0077ff; }
+  .audience.moi { color: #ffcc33; border-color: #cc9900; }
+  .rack-unit h2 { flex-wrap: wrap; }
+  .eth-btn.or { border-color: #cc9900; color: #ffcc33; }
+  .eth-btn.or:hover { background: #cc9900; border-color: #cc9900; color: #111; }
   .eth-btn:hover {
     background: #0077ff;
     border-color: #0077ff;
@@ -425,9 +430,9 @@
         </div>
 
         <div class="rack-unit u2 mobile-half">
-          <h2><span class="led blue blink"></span><span data-fr="Under Control" data-en="Under Control">Under Control</span></h2>
-          <p class="about-text" data-fr="Espace complémentaire dédié au suivi et à la gestion des dynamiques d'appartenance." data-en="Companion space dedicated to tracking and managing membership dynamics.">
-            Espace complémentaire dédié au suivi et à la gestion des dynamiques d'appartenance.
+          <h2><span class="led blue blink"></span><span data-fr="Under Control" data-en="Under Control">Under Control</span><span class="audience tous" data-fr="OUVERT À TOUS" data-en="OPEN TO EVERYONE">OUVERT À TOUS</span></h2>
+          <p class="about-text" data-fr="Ouvert à tout le monde : ce n'est pas mon cercle. N'importe quel dominant peut s'y inscrire pour gérer ses propres soumis (groupes, ordres, preuves en photo, pénalités, chasteté), et n'importe quel soumis pour suivre ce que son dominant lui demande. Pas besoin de m'appartenir pour l'utiliser." data-en="Open to everyone: this is not my circle. Any dominant can sign up to manage their own submissives (groups, orders, photo proofs, penalties, chastity), and any submissive to follow what their dominant asks. You don't need to belong to me to use it.">
+            Ouvert à tout le monde : ce n'est pas mon cercle. N'importe quel dominant peut s'y inscrire pour gérer ses propres soumis (groupes, ordres, preuves en photo, pénalités, chasteté), et n'importe quel soumis pour suivre ce que son dominant lui demande. Pas besoin de m'appartenir pour l'utiliser.
           </p>
           <a href="https://under-control.duckdns.org/index.php" class="eth-btn" target="_blank">
             <span data-fr="Ouvrir l'application" data-en="Open the application">Ouvrir l'application</span>
@@ -435,12 +440,15 @@
         </div>
 
         <div class="rack-unit u2 mobile-half">
-          <h2><span class="led blue blink"></span><span data-fr="Le Domaine d'Astro Master" data-en="Astro Master's Domain">Le Domaine d'Astro Master</span></h2>
-          <p class="about-text" data-fr="Le site de mon cercle, pour deux choses : devenir l'un de mes soumis officiels, ou regarder mes soumis officiels attitrés. Pour postuler, il faut m'écrire une lettre de motivation. Ceux qui me servent y suivent mes règles : allégeance du matin, ordres, règles sur mesure et, pour certains, une pesée quotidienne avec un objectif de poids. Les gainers y ont leur place, mais le cercle ne se limite pas à eux." data-en="The site of my circle, for two things: becoming one of my official submissives, or watching my appointed official submissives. To apply, you must write me a cover letter. Those who serve me follow my rules there: morning allegiance, orders, custom rules and, for some, a daily weigh-in with a weight goal. Gainers have their place there, but the circle is not limited to them.">
-            Le site de mon cercle, pour deux choses : devenir l'un de mes soumis officiels, ou regarder mes soumis officiels attitrés. Pour postuler, il faut m'écrire une lettre de motivation. Ceux qui me servent y suivent mes règles : allégeance du matin, ordres, règles sur mesure et, pour certains, une pesée quotidienne avec un objectif de poids. Les gainers y ont leur place, mais le cercle ne se limite pas à eux.
+          <h2><span class="led blue blink"></span><span data-fr="Le Domaine d'Astro Master" data-en="Astro Master's Domain">Le Domaine d'Astro Master</span><span class="audience moi" data-fr="POUR M'APPARTENIR" data-en="TO BELONG TO ME">POUR M'APPARTENIR</span></h2>
+          <p class="about-text" data-fr="Mon site à moi, pour m'appartenir. On y vient pour deux choses : devenir l'un de mes soumis officiels, ou regarder mes soumis officiels attitrés. Pour postuler, il faut m'écrire une lettre de motivation. C'est aussi là que se trouve le générateur d'appartenance (macaron et contrat). Ceux qui me servent y suivent mes règles : allégeance du matin, ordres, règles sur mesure et, pour certains, une pesée quotidienne avec un objectif de poids. Les gainers y ont leur place, mais le cercle ne se limite pas à eux." data-en="My own site, to belong to me. People come there for two things: becoming one of my official submissives, or watching my appointed official submissives. To apply, you must write me a cover letter. It is also where the membership generator (badge and contract) is. Those who serve me follow my rules there: morning allegiance, orders, custom rules and, for some, a daily weigh-in with a weight goal. Gainers have their place there, but the circle is not limited to them.">
+            Mon site à moi, pour m'appartenir. On y vient pour deux choses : devenir l'un de mes soumis officiels, ou regarder mes soumis officiels attitrés. Pour postuler, il faut m'écrire une lettre de motivation. C'est aussi là que se trouve le générateur d'appartenance (macaron et contrat). Ceux qui me servent y suivent mes règles : allégeance du matin, ordres, règles sur mesure et, pour certains, une pesée quotidienne avec un objectif de poids. Les gainers y ont leur place, mais le cercle ne se limite pas à eux.
           </p>
           <a href="https://poids-majordome.ddns.net/" class="eth-btn" target="_blank">
             <span data-fr="Visiter le site" data-en="Visit the site">Visiter le site</span>
+          </a>
+          <a href="https://poids-majordome.ddns.net/?action=generateur" class="eth-btn or" target="_blank">
+            <span data-fr="Générateur d'appartenance" data-en="Membership generator">Générateur d'appartenance</span>
           </a>
         </div>
       </div>
@@ -510,92 +518,14 @@
         </div>
       </div>
 
-      <div class="rack-unit u4 mobile-full">
-        <h2><span class="led green blink"></span><span data-fr="Générateur d'appartenance" data-en="Membership Generator">Générateur d'appartenance</span></h2>
-        
-        <p class="intro-generator" data-fr="Si vous souhaitez m'appartenir, vous pouvez générer un macaron d'appartenance et un contrat formel ci-dessous." data-en="If you wish to belong to me, you can generate a membership badge and a formal contract below.">
-          Si vous souhaitez m'appartenir, vous pouvez générer un macaron d'appartenance et un contrat formel ci-dessous.
+      <div class="rack-unit u2 mobile-full">
+        <h2><span class="led green blink"></span><span data-fr="Générateur d'appartenance" data-en="Membership Generator">Générateur d'appartenance</span><span class="audience moi" data-fr="POUR M'APPARTENIR" data-en="TO BELONG TO ME">POUR M'APPARTENIR</span></h2>
+        <p class="about-text" data-fr="Si vous souhaitez m'appartenir, le générateur de macaron d'appartenance et de contrat se trouve maintenant sur mon site Le Domaine d'Astro Master, le site pour m'appartenir. Under Control, lui, est ouvert à tout le monde et n'a rien à voir avec mon cercle." data-en="If you wish to belong to me, the membership badge and contract generator is now on my site Astro Master's Domain, the site to belong to me. Under Control, on the other hand, is open to everyone and has nothing to do with my circle.">
+          Si vous souhaitez m'appartenir, le générateur de macaron d'appartenance et de contrat se trouve maintenant sur mon site Le Domaine d'Astro Master, le site pour m'appartenir. Under Control, lui, est ouvert à tout le monde et n'a rien à voir avec mon cercle.
         </p>
-
-        <div class="recommendation-box">
-          <span data-fr="Note importante : En raison de mon orientation principale, il est fortement recommandé de soumettre d'abord une photo de votre cou sur mon" data-en="Important note: Due to my main orientation, it is highly recommended to first submit a photo of your neck on my">Note importante : En raison de mon orientation principale, il est fortement recommandé de soumettre d'abord une photo de votre cou sur mon</span> 
-          <a href="https://mes-cous.ydns.eu/" target="_blank" data-fr="site des cous dédié" data-en="dedicated neck site">site des cous dédié</a>.
-        </div>
-
-        <form id="generatorForm">
-          <div class="form-group" id="prenomGroup">
-            <label for="prenom" data-fr="Prénom" data-en="First Name">Prénom</label>
-            <input type="text" id="prenom" required maxlength="50">
-          </div>
-
-          <div class="form-group" id="nomGroup">
-            <label for="nom" data-fr="Nom" data-en="Last Name">Nom</label>
-            <input type="text" id="nom" required maxlength="50">
-          </div>
-
-          <div class="form-group">
-            <label data-fr="Affichage de l'identité sur le macaron" data-en="Identity display on the badge">Affichage de l'identité sur le macaron</label>
-            <div class="method-container">
-              <label class="method-radio checked">
-                <input type="radio" name="nameDisplayOption" value="both" checked>
-                <span data-fr="Prénom + Nom" data-en="First Name + Last Name">Prénom + Nom</span>
-              </label>
-              <label class="method-radio">
-                <input type="radio" name="nameDisplayOption" value="firstname">
-                <span data-fr="Prénom uniquement" data-en="First Name only">Prénom uniquement</span>
-              </label>
-              <label class="method-radio">
-                <input type="radio" name="nameDisplayOption" value="none">
-                <span data-fr="Rien" data-en="None">Rien</span>
-              </label>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label data-fr="Sélectionnez vos rôles - Seul l'Esclave du cou est obligatoire" data-en="Select your roles - Only Neck Slave is mandatory">Sélectionnez vos rôles - Seul l'Esclave du cou est obligatoire</label>
-            <div class="roles-container">
-              <label class="role-checkbox mandatory-role"><input type="checkbox" name="role" value="Esclave du cou" data-value-en="Neck Slave"><span data-fr="Esclave du cou" data-en="Neck Slave">Esclave du cou</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Sissy" data-value-en="Sissy"><span data-fr="Sissy" data-en="Sissy">Sissy</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Bouffon" data-value-en="Jester"><span data-fr="Bouffon" data-en="Jester">Bouffon</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Majordome" data-value-en="Butler"><span data-fr="Majordome" data-en="Butler">Majordome</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Poney" data-value-en="Pony"><span data-fr="Poney" data-en="Pony">Poney</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Puppy" data-value-en="Puppy"><span data-fr="Puppy" data-en="Puppy">Puppy</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Mollusque" data-value-en="Mollusk"><span data-fr="Mollusque" data-en="Mollusk">Mollusque</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Insecte" data-value-en="Insect"><span data-fr="Insecte" data-en="Insect">Insecte</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Larbin" data-value-en="Lackey"><span data-fr="Larbin" data-en="Lackey">Larbin</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Foot Slave" data-value-en="Foot Slave"><span data-fr="Foot Slave" data-en="Foot Slave">Foot Slave</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Raceplay" data-value-en="Raceplay"><span data-fr="Raceplay" data-en="Raceplay">Raceplay</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Garde du corps" data-value-en="Bodyguard"><span data-fr="Garde du corps" data-en="Bodyguard">Garde du corps</span></label>
-              <label class="role-checkbox"><input type="checkbox" name="role" value="Bear de compagnie" data-value-en="Bear pet"><span data-fr="Bear de compagnie" data-en="Bear pet">Bear de compagnie</span></label>
-            </div>
-            <div class="error-message" id="roleError" data-fr="Le rôle d'Esclave du cou est obligatoire. Le reste est optionnel." data-en="The Neck Slave role is mandatory. The rest is optional.">Le rôle d'Esclave du cou est obligatoire. Le reste est optionnel.</div>
-          </div>
-
-          <div class="form-group">
-            <label data-fr="Méthode d'envoi obligatoire" data-en="Mandatory sending method">Méthode d'envoi obligatoire</label>
-            <div class="method-container">
-              <label class="method-radio">
-                <input type="radio" name="sendMethod" value="whatsapp" required>
-                <span>WhatsApp</span>
-              </label>
-              <label class="method-radio">
-                <input type="radio" name="sendMethod" value="email" required>
-                <span>Email</span>
-              </label>
-            </div>
-            <div class="error-message" id="methodError" data-fr="Veuillez sélectionner une méthode d'envoi." data-en="Please select a sending method.">Veuillez sélectionner une méthode d'envoi.</div>
-          </div>
-
-          <button type="submit" class="submit-btn" id="submitBtn" data-fr="GÉNÉRER LE MACARON ET ENVOYER" data-en="GENERATE BADGE AND SEND">GÉNÉRER LE MACARON ET ENVOYER</button>
-        </form>
-
-        <div id="result">
-          <div id="contract"></div>
-          <canvas id="logo" width="250" height="250"></canvas>
-          <img id="badgeImg" src="" alt="Macaron d'appartenance">
-          
-          <button class="submit-btn" style="background: #222; border: 1px solid #555;" onclick="triggerManualFallback()" data-fr="[ RELANCER LE TÉLÉCHARGEMENT ET L'APPLICATION ]" data-en="[ RESTART DOWNLOAD AND OPEN APP ]">[ RELANCER LE TÉLÉCHARGEMENT ET L'APPLICATION ]</button>
-        </div>
+        <a href="https://poids-majordome.ddns.net/?action=generateur" class="eth-btn or" target="_blank">
+          <span data-fr="Ouvrir le générateur sur le Domaine" data-en="Open the generator on the Domain">Ouvrir le générateur sur le Domaine</span>
+        </a>
       </div>
     </div>
 
@@ -610,27 +540,6 @@
 
   <script>
     let currentLang = 'fr';
-    let currentPrenom = '';
-    let currentNom = '';
-    let currentRoles = [];
-    let currentContractText = '';
-
-    const roleDuties = {
-      "Majordome": { fr: "• Assurer un service domestique raffiné et élégant en portant impérativement le costume traditionnel requis\n• Maintenir l'ordre du foyer de façon irréprochable", en: "• Ensure refined and elegant domestic service while strictly wearing the required traditional suit\n• Maintain strict household order" },
-      "Poney": { fr: "• Me conformer aux entraînements équestres demandés et porter l'équipement approprié ou une combinaison de plongée en néoprène\n• Développer la force et l'endurance nécessaires pour porter confortablement le Maître de 55 kg environ sur de longues durées\n• Accomplir rigoureusement un entraînement quotidien de 20 pompes et 20 squats afin de conserver la condition physique exigée", en: "• Comply with requested equestrian training and wear appropriate equipment or a neoprene diving wetsuit\n• Develop the necessary strength and endurance to comfortably carry the Master of approximately 55 kg for extended periods\n• Rigorously perform a daily routine of 20 push-ups and 20 squats to maintain the required physical conditioning" },
-      "Puppy": { fr: "• Adopter le comportement joueur et fidèle d'un chiot\n• Suivre le dressage imposé sans discuter", en: "• Adopt the playful and loyal behavior of a puppy\n• Follow imposed training without question" },
-      "Larbin": { fr: "• Effectuer toutes les tâches ingrates demandées avec soumission\n• Rester disponible en permanence", en: "• Perform all requested menial tasks submissively\n• Remain available at all times" },
-      "Esclave du cou": { fr: "• Prendre soin de mon cou et le présenter avec élégance, que ce soit de manière virtuelle ou réelle\n• Accepter de me laisser toucher le cou par le Maître et me soumettre inconditionnellement à ses demandes de photos de mon cou, dans la position exacte qu'il exigera et à tout moment", en: "• Take care of my neck and present it with elegance, whether in a virtual or real setting\n• Consent to having my neck touched by the Master and unconditionally submit to any demands for neck photos, in the exact position required and at any given moment" },
-      "Foot Slave": { fr: "• Assurer le massage et le soin des pieds du Maître\n• Adorer ses pieds avec une dévotion totale", en: "• Ensure massage and foot care for the Master\n• Worship his feet with absolute devotion" },
-      "Raceplay": { fr: "• Accepter pleinement les dynamiques de domination, de soumission ou d'humiliation basées sur des stéréotypes, tabous et rôles ethniques ou raciaux négociés, en portant le pagne exigé pour la mise en scène\n• Respecter scrupuleusement le cadre et les mots de sécurité établis", en: "• Fully accept dominance, submission, or humiliation dynamics based on negotiated ethnic or racial stereotypes and taboos, while wearing the required loincloth for the staging\n• Strictly respect the established framework and safety words" },
-      "Garde du corps": { fr: "• Veiller avec une vigilance absolue à la sécurité physique et émotionnelle du Maître\n• Conserver en permanence une posture rigide au garde-à-vous, avec les mains jointes fermement dans le dos dès que je suis en sa présence\n• Accomplir rigoureusement un entraînement quotidien de 20 pompes et 20 squats afin de conserver l'excellence et la discipline physique requises", en: "• Watch over the physical and emotional security of the Master with absolute vigilance\n• Permanently maintain a rigid standing attention posture, keeping my hands bound behind my back whenever in his presence\n• Rigorously perform a daily routine of 20 push-ups and 20 squats to maintain physical excellence and the strict required discipline" },
-      "Bear de compagnie": { fr: "• Embrasser mon identité bear dans la relation\n• Accepter l'appréciation de ma pilosité et de ma carrure avec stature massive", en: "• Embrace my bear identity within the relationship\n• Accept appreciation of my body hair and bulky build" },
-      "Mollusque": { fr: "• Me comporter en mollusque de compagnie comme une limace ou un escargot\n• Ramper exclusivement au sol selon la volonté du Maître\n• Facultatif et soumis à un accord mutuel : Accepter d'être nourri de force, y compris avec de vrais insectes et mollusques, selon la volonté du Maître", en: "• Behave as a pet mollusk like a snail or slug\n• Crawl exclusively on the ground according to the Master's will\n• Optional and subject to mutual agreement: Accept being force-fed, including with real insects and mollusks, according to the Master's will" },
-      "Insecte": { fr: "• Adopter la posture et la condition d'un insecte\n• Demeurer et ramper au sol en signe de soumission absolue\n• Facultatif et soumis à un accord mutuel : Accepter d'être nourri de force, y compris avec de vrais insectes et mollusques, selon les ordres du Maître", en: "• Adopt the posture and condition of an insect\n• Remain and crawl on the ground as a sign of absolute submission\n• Optional (subject to mutual agreement): Accept being force-fed, including with real insects and mollusks, according to the Master's orders" },
-      "Bouffon": { fr: "• Assurer le divertissement du Maître en acceptant d'être ridicule volontairement\n• Raconter des blagues, faire des pitreries et tout mettre en œuvre pour le distraire selon ses exigences", en: "• Provide entertainment for the Master by willingly accepting to look ridiculous\n• Tell jokes, perform antics, and do everything possible to distract him according to his requirements" },
-      "Sissy": { fr: "• Prendre en charge de manière rigoureuse l'intégralité des tâches ménagères et domestiques requises par le Maître\n• Accepter l'humiliation et la frustration inhérentes à ma condition de soumission", en: "• Take full and rigorous charge of all household and domestic chores demanded by the Master\n• Accept the humiliation and frustration inherent to my submissive status" }
-    };
-
     const kinkDefinitions = {
       cou: { fr: { title: "Fétichiste du cou", description: "Mon obsession absolue. L'intégralité de mes relations s'articule autour de la grâce, de la nudité et de la mise en valeur du cou de mes partenaires soumis. J'ai une attirance très marquée pour les personnes en surpoids avec un cou arrondi et une apparence imberbe ou avec un bouc circulaire net. La nudité générale ou génitale ne m'intéresse pas, je préfère les personnes en costume ou combinaison." }, en: { title: "Neck Fetishist", description: "My absolute obsession. All my relationships revolve around the grace, bareness, and presentation of my submissive partners' necks. I am strongly drawn to overweight individuals with a rounded neck and either a clean-shaven appearance or a neat circle beard. General or genital nudity does not interest me, I prefer people in costumes or suits." } },
       dominant: { fr: { title: "Dominant actif", description: "Mon mode d'expression naturel : assurer un leadership clair, protecteur, bienveillant et structurant dans la relation D/s." }, en: { title: "Active Dominant", description: "My natural way of being: providing clear, protective, caring, and structured leadership within the D/s relationship." } },
@@ -685,173 +594,6 @@
         document.getElementById('kinkDescription').textContent = data.description;
         document.getElementById('kinkExplanation').classList.add('show');
       });
-    });
-
-    document.querySelectorAll('.method-radio input[type="radio"]').forEach(input => {
-      input.addEventListener('change', function() {
-        const groupName = this.getAttribute('name');
-        document.querySelectorAll(`.method-radio input[name="${groupName}"]`).forEach(r => {
-          r.parentElement.classList.remove('checked');
-        });
-        if(this.checked) {
-          this.parentElement.classList.add('checked');
-        }
-
-        if (groupName === 'nameDisplayOption') {
-          const prenomInput = document.getElementById('prenom');
-          const nomInput = document.getElementById('nom');
-          const prenomGroup = document.getElementById('prenomGroup');
-          const nomGroup = document.getElementById('nomGroup');
-          
-          if (this.value === 'both') {
-            prenomGroup.style.display = 'block';
-            prenomInput.required = true;
-            nomGroup.style.display = 'block';
-            nomInput.required = true;
-          } else if (this.value === 'firstname') {
-            prenomGroup.style.display = 'block';
-            prenomInput.required = true;
-            nomGroup.style.display = 'none';
-            nomInput.required = false;
-            nomInput.value = '';
-          } else if (this.value === 'none') {
-            prenomGroup.style.display = 'none';
-            prenomInput.required = false;
-            prenomInput.value = '';
-            nomGroup.style.display = 'none';
-            nomInput.required = false;
-            nomInput.value = '';
-          }
-        }
-      });
-    });
-
-    function drawTextAlongArc(ctx, str, centerX, centerY, radius, startAngle) {
-      ctx.save();
-      ctx.translate(centerX, centerY);
-      const anglePerChar = 0.11; 
-      const totalAngle = str.length * anglePerChar;
-      let currentAngle = startAngle - (totalAngle / 2) + (anglePerChar / 2);
-
-      for (let i = 0; i < str.length; i++) {
-        ctx.save();
-        ctx.rotate(currentAngle);
-        ctx.translate(0, -radius);
-        ctx.fillText(str[i], 0, 0);
-        ctx.restore();
-        currentAngle += anglePerChar;
-      }
-      ctx.restore();
-    }
-
-    document.getElementById('generatorForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      
-      const neckSlaveCheckbox = document.querySelector('input[value="Esclave du cou"]');
-      if (!neckSlaveCheckbox || !neckSlaveCheckbox.checked) {
-        document.getElementById('roleError').classList.add('show');
-        document.getElementById('roleError').scrollIntoView({ behavior: 'smooth' });
-        return;
-      }
-      document.getElementById('roleError').classList.remove('show');
-
-      currentPrenom = document.getElementById('prenom').value;
-      currentNom = document.getElementById('nom').value;
-      currentRoles = Array.from(document.querySelectorAll('input[name="role"]:checked')).map(cb => cb.value);
-
-      const selectedMethod = document.querySelector('input[name="sendMethod"]:checked').value;
-      const identityOption = document.querySelector('input[name="nameDisplayOption"]:checked').value;
-
-      let contractPrenom = currentPrenom || "___________";
-      let contractNom = currentNom || "___________";
-
-      let engs = currentLang === 'fr' ? '• Servir avec dévouement et respect\n• Honorer les règles établies et le fétiche du Maître\n' : '• Serve with dedication and respect\n• Honor established rules and the Master\'s fetish\n';
-      
-      currentRoles.forEach(role => {
-        const baseRole = Object.keys(roleDuties).find(r => r.startsWith(role.substring(0,4)));
-        if(baseRole && roleDuties[baseRole]) {
-          engs += roleDuties[baseRole][currentLang] + '\n';
-        }
-      });
-
-      let renderedRolesFr = currentRoles.map(r => r === "Mollusque" ? "Mollusque" : r);
-      let renderedRolesEn = Array.from(document.querySelectorAll('input[name="role"]:checked')).map(cb => cb.parentElement.querySelector('span').getAttribute('data-en'));
-
-      currentContractText = currentLang === 'fr' 
-        ? `CONTRAT D'APPARTENANCE\n\nJe soussigné(e) ${contractPrenom} ${contractNom}, reconnais officiellement mes rôles de ${renderedRolesFr.join(', ')} auprès d'Astro Master.\n\nJe m'engage à :\n${engs}\nCe contrat est basé sur la confiance mutuelle et le respect absolu de notre dynamique.\nSigné le ${new Date().toLocaleDateString('fr-FR')}`
-        : `MEMBERSHIP CONTRACT\n\nI, the undersigned ${contractPrenom} ${contractNom}, officially acknowledge my roles as ${renderedRolesEn.join(', ')} of Astro Master.\n\nI commit to:\n${engs}\nThis contract is based on mutual trust and absolute respect for our dynamic.\nSigned on ${new Date().toLocaleDateString('en-US')}`;
-      
-      document.getElementById('contract').textContent = currentContractText;
-      
-      const canvas = document.getElementById('logo');
-      const ctx = canvas.getContext('2d');
-      ctx.clearRect(0,0,250,250);
-      ctx.fillStyle = '#111'; ctx.beginPath(); ctx.arc(125,125,115,0,Math.PI*2); ctx.fill();
-      ctx.strokeStyle = '#0077ff'; ctx.lineWidth = 4; ctx.stroke();
-      
-      ctx.fillStyle = '#0077ff'; ctx.font = 'bold 13px Inter'; ctx.textAlign = 'center';
-      drawTextAlongArc(ctx, "J'APPARTIENS À ASTRO MASTER", 125, 125, 88, 0);
-      
-      ctx.fillStyle = '#fff';
-      let fontSize = 13;
-      if (currentRoles.length > 2) fontSize = 11;
-      ctx.font = `bold ${fontSize}px Inter`;
-      
-      const offsetStart = 115;
-      currentRoles.forEach((role, idx) => {
-        ctx.fillText(role.toUpperCase(), 125, offsetStart + (idx * (fontSize + 5)));
-      });
-      
-      ctx.fillStyle = '#888';
-      ctx.font = '12px Inter';
-      const yPos = offsetStart + 20 + (currentRoles.length * (fontSize + 5));
-      
-      if (identityOption === 'both') {
-        ctx.fillText(`${currentPrenom} ${currentNom}`, 125, yPos);
-      } else if (identityOption === 'firstname') {
-        ctx.fillText(`${currentPrenom}`, 125, yPos);
-      }
-      
-      const badgeImg = document.getElementById('badgeImg');
-      badgeImg.src = canvas.toDataURL('image/jpeg');
-      badgeImg.style.display = 'block';
-
-      document.getElementById('result').classList.add('show');
-      document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
-
-      executeSimultaneousDownloadAndAppFlow(selectedMethod);
-    });
-
-    function executeSimultaneousDownloadAndAppFlow(method) {
-      const { jsPDF } = window.jspdf;
-      const doc = new jsPDF();
-      doc.text(doc.splitTextToSize(currentContractText, 180), 15, 20);
-      doc.addImage(document.getElementById('logo').toDataURL('image/jpeg'), 'JPEG', 70, 150, 70, 70);
-      doc.save('contrat_appartenance.pdf');
-
-      setTimeout(() => {
-        const link = document.createElement('a');
-        link.download = 'macaron_appartenance.jpg';
-        link.href = document.getElementById('logo').toDataURL('image/jpeg');
-        link.click();
-      }, 300);
-
-      setTimeout(() => {
-        if (method === 'whatsapp') {
-          window.open("https://wa.me/33783204184?text=" + encodeURIComponent(currentContractText), '_blank');
-        } else if (method === 'email') {
-          window.open("mailto:jeanbaptisteandrivet@gmail.com?subject=Nouveau Contrat d'Appartenance&body=" + encodeURIComponent(currentContractText));
-        }
-      }, 600);
-    }
-
-    function triggerManualFallback() {
-      const selectedMethod = document.querySelector('input[name="sendMethod"]:checked').value;
-      executeSimultaneousDownloadAndAppFlow(selectedMethod);
-    }
-
-    document.querySelectorAll('.role-checkbox input').forEach(input => {
-      input.addEventListener('change', function() { this.parentElement.classList.toggle('checked', this.checked); });
     });
 
     updateCopyrightText();
